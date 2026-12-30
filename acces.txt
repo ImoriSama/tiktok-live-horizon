@@ -1,5 +1,5 @@
 tiktok-live 1
-version 0.3.1 nightly-2026-12-29-fbf1ec3 86cac781991fc2ef8cc90b60632752a20c6ca9e305966b8e8aa1d1a968727241 https://github.com/ImoriSama/tiktok-live-horizon/releases/download/v0.3.1/tiktok_live.bin
+version 0.3.5 nightly-2026-12-29-fbf1ec3 30e0f50cef6043d3adaa33f6153be8b222a061fef65512a48780c4a99e8b3b5a https://github.com/ImoriSama/tiktok-live-horizon/releases/download/v0.3.5/tiktok_live.bin
 p cf8970b1cb0d4bc8b050fc29f4474e07 *
 p 36d1ec97896a0189c397f0db91694fed *
 p ad6563d3270329eba37c1ffeaf85ce03 *
