@@ -1,5 +1,10 @@
 # Nouveautés de TikTok Live
 
+## 0.3.6 - 30 décembre 2026
+### Mise à jour du mod
+- « Fichier du mod introuvable » corrigé : la mise à jour marche même si le fichier du mod a un autre nom, ou s'il manque dans l'instance
+- Une ancienne copie du mod dans le même dossier est mise de côté, et le mod est réactivé s'il ne l'était plus
+
 ## 0.3.5 - 30 décembre 2026
 ### Objectif de follows
 - Nouvel overlay dans tous les modes : une barre se remplit à chaque nouveau follow du live
