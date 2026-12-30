@@ -1,5 +1,22 @@
 # Nouveautés de TikTok Live
 
+## 0.3.7 - 30 décembre 2026
+### Bolides
+- 12 circuits au lieu de 6, et tous plus grands : Vallée des Cerisiers, Grotte de Cristal, Temple de la Jungle, Désert des Géants, Grand Boulevard, Archipel du Ciel
+- 10 nouvelles actions pour les viewers : grand saut, fantôme, avance, échange de place, huile chez les rivaux, recul, panne, vent, crevaison, bombes
+- 6 nouveaux objets à ramasser : bombe, fantôme, grand saut, plein de nitro, triple missile, voleur
+- Podium à la fin de chaque coupe : les trois premiers sur leurs marches, coupe, feux d'artifice et confettis
+- Option « Voitures du jeu (bots) » pour ne courir qu'entre joueurs
+- Plus aucun bonus ni boost caché derrière un tremplin
+- Rester arrêté en pleine côte n'éjecte plus du serveur (« Flying is not enabled »)
+### Walls
+- 100 tunnels au lieu de 30. Les 10 derniers sont HARDCORE
+- Plus d'obstacles : lasers, boules en zigzag, portes multiples...
+- Vraie fin : le tunnel explose, le trophée apparaît et le feu d'artifice part
+- Plus de tunnel qui brûle, plus de portail bloqué à la fin
+### Voix
+- Option « Lire les émojis » : « cœur », « feu », « mort de rire »...
+
 ## 0.3.6 - 30 décembre 2026
 ### Mise à jour du mod
 - « Fichier du mod introuvable » corrigé : la mise à jour marche même si le fichier du mod a un autre nom, ou s'il manque dans l'instance
