@@ -1,5 +1,21 @@
 # Nouveautés de TikTok Live
 
+## 0.3.9 - 30 décembre 2026
+### Casque VR
+- Tous les modes et le multijoueur se jouent en VR avec le mod facultatif Horizon VR (1.3 ou plus). Sans lui, rien ne change.
+- Menus : on pointe avec la main, on clique avec la gâchette. Les deux sticks cliqués ensemble ouvrent le menu du mod.
+- Zombies : l'arme est dans ta main et tire où elle pointe. X recharge ou achète, les poignées lancent une grenade et changent d'arme, un coup de main donne le couteau.
+- Bolides : gâchettes pour accélérer et freiner, A pour déraper, poignée droite pour la nitro, X pour l'objet.
+- Parkour et Walls : baisse-toi pour de vrai pour glisser ou passer dessous. Elytra et Jardin : on va où on regarde.
+- Confort : ni secousse, ni zoom, ni vue à l'envers dans le casque. Les manettes vibrent, et la « tête à l'envers » inverse les commandes.
+
+## 0.3.8 - 30 décembre 2026
+### Chunk du chat
+- Après le dragon, les crédits de Minecraft laissent la place aux statistiques du live et de la partie.
+- Nouvelle action « Destruction », qui fait disparaître les chunks autour de toi. Tu choisis combien.
+### Catastrophes
+- 8 nouvelles, 20 en tout : tornade de feu, bombe nucléaire, geysers géants, gouffre géant, tempête de sable, pluie acide, gravité inversée, quadrillage laser.
+
 ## 0.3.7 - 30 décembre 2026
 ### Bolides
 - 12 circuits au lieu de 6, et tous plus grands : Vallée des Cerisiers, Grotte de Cristal, Temple de la Jungle, Désert des Géants, Grand Boulevard, Archipel du Ciel
