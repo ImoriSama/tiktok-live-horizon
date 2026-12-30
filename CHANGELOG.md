@@ -1,5 +1,11 @@
 # Nouveautés de TikTok Live
 
+## 0.4.1 - 30 décembre 2026
+### Réalité virtuelle
+- Le chat du live s'affiche dans le casque, à gauche : les derniers messages, avec le pseudo et l'image de chacun.
+- Il se déplace, se redimensionne et change de style comme les autres overlays.
+- Trois options : nombre de lignes, durée d'un message, et « Toujours » pour l'avoir aussi sans casque.
+
 ## 0.4.0 - 30 décembre 2026
 ### Horizon
 - Le mod passe sur la version d'Horizon du 30 décembre. Mets d'abord le mod à jour depuis le jeu, puis ferme tout : le launcher propose ensuite le nouvel Horizon.
