@@ -1,5 +1,10 @@
 # Nouveautés de TikTok Live
 
+## 0.4.0 - 30 décembre 2026
+### Horizon
+- Le mod passe sur la version d'Horizon du 30 décembre. Mets d'abord le mod à jour depuis le jeu, puis ferme tout : le launcher propose ensuite le nouvel Horizon.
+- En VR, il faut Horizon VR 1.4.0.
+
 ## 0.3.9 - 30 décembre 2026
 ### Casque VR
 - Tous les modes et le multijoueur se jouent en VR avec le mod facultatif Horizon VR (1.3 ou plus). Sans lui, rien ne change.
