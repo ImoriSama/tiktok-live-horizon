@@ -1,5 +1,17 @@
 # Nouveautés de TikTok Live
 
+## 0.4.2 - 31 décembre 2026
+### Catastrophes
+- Bombe nucléaire : un cratère de 140 blocs de large, des mares de lave, et la terre brûlée tout autour.
+- Geyser spatial : il part sous tes pieds et t'envoie à 200 blocs, devant la Lune, Mars et Saturne. Tu retombes comme une météorite.
+- Le gouffre géant devient « Sables mouvants » : le sol t'aspire, puis te recrache dans le ciel. Tu peux fuir si tu cours tout de suite.
+- Tornade de feu : elle te poursuit, entourée de colonnes de flammes, crache des boules de feu et finit en explosion.
+- Tempête de sable : un ver géant sort sous tes pieds, quatre fois.
+- Pluie acide : elle vise ta position. Cours, elle ronge aussi les toits.
+- Gravité inversée : une seule suffit pour t'envoler à 15 blocs, puis te plaquer au sol.
+- Quadrillage laser : les lasers te suivent, te brûlent, puis se rejoignent sur toi et explosent.
+- Si tu meurs, celle qui te poursuivait s'arrête : elle ne t'attend plus à ta réapparition.
+
 ## 0.4.1 - 30 décembre 2026
 ### Réalité virtuelle
 - Le chat du live s'affiche dans le casque, à gauche : les derniers messages, avec le pseudo et l'image de chacun.
