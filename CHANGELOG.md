@@ -1,5 +1,10 @@
 # Nouveautés de TikTok Live
 
+## 0.4.3 - 1 janvier 2027
+### Horizon
+- Le mod passe sur la version d'Horizon du 31 décembre. Mets d'abord le mod à jour depuis le jeu, puis ferme tout : le launcher propose ensuite le nouvel Horizon.
+- En VR, il faut Horizon VR 1.4.1.
+
 ## 0.4.2 - 31 décembre 2026
 ### Catastrophes
 - Bombe nucléaire : un cratère de 140 blocs de large, des mares de lave, et la terre brûlée tout autour.
