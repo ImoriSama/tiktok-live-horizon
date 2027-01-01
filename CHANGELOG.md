@@ -1,5 +1,10 @@
 # Nouveautés de TikTok Live
 
+## 0.5.1 - 1 janvier 2027
+### Horizon
+- Le mod passe sur la version d'Horizon du 1er janvier. Mets d'abord le mod à jour depuis le jeu, puis ferme tout : le launcher propose ensuite le nouvel Horizon.
+- En VR, il faut Horizon VR 1.4.2.
+
 ## 0.5.0 - 1 janvier 2027
 ### Chat vocal
 - À plusieurs sur un serveur : parle aux autres joueurs. Leur voix vient de là où ils sont, et faiblit avec la distance.
