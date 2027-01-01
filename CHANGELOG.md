@@ -1,5 +1,14 @@
 # Nouveautés de TikTok Live
 
+## 0.5.0 - 1 janvier 2027
+### Chat vocal
+- À plusieurs sur un serveur : parle aux autres joueurs. Leur voix vient de là où ils sont, et faiblit avec la distance.
+- Maintiens Verr. Maj pour parler, M pour couper ton micro. Ou règle « À la voix », sans touche. Les touches se changent dans les Contrôles du jeu.
+- Des effets selon le mode : radio en Bolides et en Elytra, tunnel dans Walls, cage de prison et grottes dans Chunk du chat, voix qui tremble sur la tondeuse, mégaphone en Speed Up, cri dans une chute, fantôme quand on est mort.
+- Nouvelle page « Vocal » : ton micro, t'entendre avant de jouer, le volume de chaque joueur, la force des effets.
+- L'opérateur choisit qui entend qui, jusqu'où, et peut imposer une voix à tous : hélium, géant, robot, monstre...
+- Deux nouveaux overlays : qui parle, et une icône au-dessus des têtes.
+
 ## 0.4.3 - 1 janvier 2027
 ### Horizon
 - Le mod passe sur la version d'Horizon du 31 décembre. Mets d'abord le mod à jour depuis le jeu, puis ferme tout : le launcher propose ensuite le nouvel Horizon.
